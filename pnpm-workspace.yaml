@@ -1,0 +1,8 @@
+allowBuilds:
+  '@discordjs/opus': true
+  '@matrix-org/matrix-sdk-crypto-nodejs': true
+  koffi: true
+  openclaw: true
+  protobufjs: true
+  sharp: true
+  unrs-resolver: true
